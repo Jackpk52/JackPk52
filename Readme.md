@@ -5,6 +5,10 @@
 **Specialty:** AI Web Development
 
 ---
+# Languages I Code
+
+**Python, Javascript, CSS, HTML***
+---
 
 🚀 **Notable Project:**  
 **AI Madness Py** – My largest contribution, pushing the boundaries of AI-driven web applications.
